@@ -1,161 +1,36 @@
-<!DOCTYPE html>
-<html lang="es" class="h-full">
-<head>
-<meta charset="utf-8" />
-<title>SIMPLIFY·IA</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
-<script src="https://cdn.tailwindcss.com"></script>
-</head>
-<body class="h-full bg-white text-slate-900" style="font-family: 'Inter', sans-serif;">
-<header class="bg-white shadow">
-  <div class="max-w-7xl mx-auto flex justify-between items-center p-4">
-    <a href="#" class="text-2xl font-bold text-emerald-600">SIMPLIFY·IA</a>
-    <nav class="space-x-4 text-sm">
-      <a href="#servicios" class="hover:text-emerald-600">Servicios</a>
-      <a href="#metodologia" class="hover:text-emerald-600">Metodología</a>
-      <a href="#resultados" class="hover:text-emerald-600">Resultados</a>
-
-      <a href="#faq" class="hover:text-emerald-600">FAQ</a>
-
-      <a href="#contacto" class="hover:text-emerald-600">Contacto</a>
-    </nav>
-  </div>
-</header>
-
-<section class="relative">
-  <img src="https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=1920&q=80" alt="Equipo de trabajo" class="w-full h-96 object-cover">
-  <div class="absolute inset-0 bg-black/50 flex flex-col items-center justify-center text-center text-white p-4">
-    <h1 class="text-4xl font-bold mb-4">Transformamos tu empresa en una organización más productiva y rentable.</h1>
-    <p class="text-lg mb-6 max-w-2xl">Integramos procesos estandarizados, ERP (Dynamics 365 Business Central) e IA aplicada para controlar costes, anticipar desviaciones y acelerar la ejecución.</p>
-    <a href="#contacto" class="bg-emerald-600 hover:bg-emerald-500 text-white px-6 py-3 rounded">Cuéntame tu reto</a>
-  </div>
-</section>
-
-<section id="servicios" class="py-16 bg-gray-50">
-  <div class="max-w-7xl mx-auto px-4">
-    <h2 class="text-3xl font-semibold text-center mb-12">Servicios</h2>
-    <div class="grid md:grid-cols-3 gap-8">
-      <div class="bg-white p-6 rounded shadow">
-        <img src="https://images.unsplash.com/photo-1557200134-90327ee9fafa?auto=format&fit=crop&w=600&q=80" alt="Dirección estratégica" class="h-40 w-full object-cover rounded mb-4">
-        <h3 class="font-semibold mb-2">Dirección estratégica y operativa</h3>
-        <p class="text-sm">Impulsamos tu organización hacia la excelencia con planificación y seguimiento efectivos.</p>
-      </div>
-      <div class="bg-white p-6 rounded shadow">
-        <img src="https://images.unsplash.com/photo-1559027615-cd4629a90b58?auto=format&fit=crop&w=600&q=80" alt="Implantación ERP" class="h-40 w-full object-cover rounded mb-4">
-        <h3 class="font-semibold mb-2">Implantación ERP (Dynamics 365 BC)</h3>
-        <p class="text-sm">Integramos soluciones ERP adaptadas a tus procesos para mejorar la gestión empresarial.</p>
-      </div>
-      <div class="bg-white p-6 rounded shadow">
-        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=600&q=80" alt="Central de Compras" class="h-40 w-full object-cover rounded mb-4">
-        <h3 class="font-semibold mb-2">Central de Compras Inteligente (IA)</h3>
-        <p class="text-sm">Optimizamos tus compras con algoritmos que analizan y anticipan necesidades.</p>
-      </div>
-      <div class="bg-white p-6 rounded shadow">
-        <img src="https://images.unsplash.com/photo-1558211583-d26f39f1fd53?auto=format&fit=crop&w=600&q=80" alt="Lean Construction" class="h-40 w-full object-cover rounded mb-4">
-        <h3 class="font-semibold mb-2">Lean Construction y excelencia operacional</h3>
-        <p class="text-sm">Aplicamos metodologías Lean para reducir desperdicios y aumentar la productividad.</p>
-      </div>
-      <div class="bg-white p-6 rounded shadow">
-        <img src="https://images.unsplash.com/photo-1506765515384-028b60a970df?auto=format&fit=crop&w=600&q=80" alt="Analítica predictiva" class="h-40 w-full object-cover rounded mb-4">
-        <h3 class="font-semibold mb-2">Analítica predictiva</h3>
-        <p class="text-sm">Usamos datos para anticipar escenarios y apoyar la toma de decisiones.</p>
-      </div>
-      <div class="bg-white p-6 rounded shadow">
-        <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=600&q=80" alt="Formación ejecutiva" class="h-40 w-full object-cover rounded mb-4">
-        <h3 class="font-semibold mb-2">Formación ejecutiva en IA aplicada</h3>
-        <p class="text-sm">Capacitamos a líderes para implementar IA en sus áreas de negocio.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="metodologia" class="py-16">
-  <div class="max-w-7xl mx-auto px-4">
-    <h2 class="text-3xl font-semibold text-center mb-12">Metodología</h2>
-    <ol class="flex flex-col md:flex-row justify-between text-sm space-y-4 md:space-y-0">
-      <li class="flex-1 text-center">
-        <div class="text-emerald-600 font-bold text-xl mb-2">1</div>
-        <div>Diagnóstico</div>
-      </li>
-      <li class="flex-1 text-center">
-        <div class="text-emerald-600 font-bold text-xl mb-2">2</div>
-        <div>Hoja de Ruta</div>
-      </li>
-      <li class="flex-1 text-center">
-        <div class="text-emerald-600 font-bold text-xl mb-2">3</div>
-        <div>MVPs & Pilotos</div>
-      </li>
-      <li class="flex-1 text-center">
-        <div class="text-emerald-600 font-bold text-xl mb-2">4</div>
-        <div>Escalado</div>
-      </li>
-      <li class="flex-1 text-center">
-        <div class="text-emerald-600 font-bold text-xl mb-2">5</div>
-        <div>Gobierno & Mejora Continua</div>
-      </li>
-    </ol>
-  </div>
-</section>
-
-<section id="resultados" class="py-16 bg-gray-50">
-  <div class="max-w-7xl mx-auto px-4">
-    <h2 class="text-3xl font-semibold text-center mb-12">Resultados</h2>
-    <ul class="space-y-4 text-sm max-w-3xl mx-auto">
-      <li>Ramp-up aeroestructuras → estabilización ~6 meses en takt ≈ 1 u.</li>
-      <li>Roadmap 2024–27 → optimizar margen.</li>
-    </ul>
-  </div>
-</section>
-
-<section id="about" class="py-16">
-  <div class="max-w-5xl mx-auto flex flex-col md:flex-row items-center gap-8 px-4">
-    <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=600&q=80" alt="Consultor" class="w-full md:w-1/2 rounded shadow">
-    <div>
-      <h2 class="text-3xl font-semibold mb-4">Sobre mí</h2>
-      <p class="text-sm">Acompaño a empresas en su transformación digital combinando estrategia, tecnología y personas. Mi misión es convertir la IA en una ventaja competitiva real.</p>
-    </div>
-  </div>
-</section>
-
-
-<section id="faq" class="py-16 bg-gray-50">
-  <div class="max-w-7xl mx-auto px-4">
-    <h2 class="text-3xl font-semibold text-center mb-12">Preguntas frecuentes</h2>
-    <div class="space-y-8 max-w-3xl mx-auto text-sm">
-      <div>
-        <h3 class="font-semibold mb-2">¿Qué beneficios aporta la IA a mi empresa?</h3>
-        <p>La IA permite automatizar tareas, anticipar necesidades y tomar decisiones basadas en datos.</p>
-      </div>
-      <div>
-        <h3 class="font-semibold mb-2">¿Cuánto tiempo se tarda en implantar un ERP?</h3>
-        <p>Depende de la complejidad, pero un proyecto típico puede durar de 3 a 6 meses.</p>
-      </div>
-      <div>
-        <h3 class="font-semibold mb-2">¿Ofrecéis soporte continuo tras la implantación?</h3>
-        <p>Sí, acompañamos a tu equipo con soporte y formación para garantizar el éxito a largo plazo.</p>
-      </div>
-      <div>
-        <h3 class="font-semibold mb-2">¿Qué sectores pueden beneficiarse?</h3>
-        <p>Trabajamos con empresas de industrias como construcción, manufactura y servicios profesionales.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-
-<section id="contacto" class="py-16 bg-gray-900 text-white">
-  <div class="max-w-7xl mx-auto px-4 text-center">
-    <h2 class="text-3xl font-semibold mb-4">Contacto</h2>
-    <p class="mb-8">josemoyacarrasco@gmail.com</p>
-    <a href="mailto:josemoyacarrasco@gmail.com" class="bg-emerald-600 hover:bg-emerald-500 text-white px-6 py-3 rounded">Envíame un email</a>
-  </div>
-</section>
-
-<footer class="py-8 text-center text-xs text-gray-500">
-  &copy; 2024 Simplify·IA. Todos los derechos reservados.
-</footer>
-
-</body>
-</html>
+<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>José Moya Carrasco · Asesor estratégico para consejos de administración</title><meta name="description" content="Asesoro a consejos de administración y equipos directivos en la definición, despliegue y seguimiento del plan estratégico y en la adopción de IA."><meta name="theme-color" content="#070a0e"><meta property="og:title" content="José Moya Carrasco · Estrategia que se ejecuta"><meta property="og:description" content="Del Consejo a cada equipo. Estrategia, operaciones e inteligencia artificial."><meta property="og:type" content="website"><meta property="og:image" content="public/asesoria/jose-moya.webp"><link rel="preload" href="public/asesoria/dm.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="public/asesoria/cg.ttf" as="font" type="font/ttf" crossorigin><link rel="icon" href="public/asesoria/mark.svg"><link rel="stylesheet" href="public/asesoria/style.css"><script defer src="public/asesoria/app.js"></script></head><body><div id="progress" aria-hidden="true"></div>
+<header><a class="brand" href="#inicio"><img alt="" src="public/asesoria/mark.svg">José Moya</a>
+<nav id="nav"><a href="#perfil">Sobre mí</a><a href="#servicios">Servicios</a><a href="#metodo">Hoshin Kanri</a><a href="#ia">IA aplicada</a></nav>
+<a class="talk" href="#contacto">Hablemos</a><button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menú"><i></i><i></i></button></header>
+<main><section id="inicio">
+<div class="art"><video playsinline muted loop poster="public/asesoria/v0.webp" src="public/asesoria/v0.mp4"></video></div>
+<div class="intro"><small>Asesor estratégico</small><div aria-live="polite" id="copy"><h1>Estrategia que<br><em>se ejecuta.</em></h1><p>Ayudo a consejos de administración y equipos directivos a definir su estrategia, llevarla a cada departamento y seguir sus resultados.</p></div>
+<a class="primary" href="#servicios" id="discover">Cómo puedo ayudarte</a></div>
+<div class="rail"><a href="#perfil" class="scroll"><span></span>Desliza para explorar</a>
+<div class="slides"><span id="num">01</span><div id="steps"><button aria-label="Estrategia" aria-pressed="true"></button><button aria-label="Operaciones"></button><button aria-label="Inteligencia artificial"></button></div>03<button class="pause" aria-label="Pausar animaciones">Ⅱ</button></div></div></section>
+<section class="light split" id="perfil">
+<div class="portrait"><img src="public/asesoria/jose-moya.webp" width="1122" height="1402" alt="Retrato de José Moya Carrasco generado a partir de sus fotografías"></div>
+<div><small>Sobre mí</small><h2>Soy José<br><em>Moya Carrasco.</em></h2>
+<p class="lead">Cuando el Consejo aprueba un plan, ¿qué cambia el lunes en el trabajo de cada persona?</p>
+<p>Esa pregunta guía mi trabajo como asesor. Acompaño al Consejo desde las primeras conversaciones sobre el futuro del negocio hasta la revisión de los resultados. Entre ambos momentos trabajo con los equipos que tienen que hacer realidad el plan.</p>
+<p>Fui director de Calidad en Aciturri, en la industria aeronáutica. Hoy dirijo Innovación y Transformación Digital en Grupo Aconser, donde he liderado el cambio a Business Central y la mejora de procesos en construcción y eficiencia energética.</p>
+<div class="degree">Ingeniería Aeroespacial · Universidad de Sevilla<br>Executive MBA · San Telmo Business School</div></div></section>
+<section class="light split" id="servicios"><div><small>Servicios</small><h2>Del pensamiento<br><em>estratégico</em><br>a la acción.</h2><p>Podemos empezar con una decisión que el Consejo aún está valorando o con un plan aprobado que necesita avanzar.</p><a class="under" href="#contacto">Cuéntame en qué punto estás</a></div>
+<div>
+<details open><summary>Definir la estrategia con el Consejo</summary><p>¿En qué mercados merece la pena crecer? ¿Qué tendríamos que dejar de hacer? Preparo y facilito sesiones con el Consejo y la Dirección para contrastar escenarios, revisar las capacidades de la empresa y decidir dónde concentrar los recursos.</p><b>El resultado es un plan estratégico con prioridades, metas a varios años y criterios para decidir qué inversiones acometer.</b></details>
+<details><summary>Desplegar el plan con Hoshin Kanri</summary><p>Traducimos cada prioridad en objetivos anuales. Las direcciones y sus equipos contrastan la carga de trabajo, negocian recursos y acuerdan qué puede asumir cada persona.</p><b>Cada iniciativa queda vinculada a un objetivo, un departamento, un responsable, un indicador y una fecha.</b><br><a class="under" href="#metodo">Explora la matriz X</a></details>
+<details><summary>Hacer seguimiento con el Consejo</summary><p>Diseño el cuadro de mando y acompaño al Consejo en las revisiones del plan. Comparamos el resultado a fecha con el objetivo y la previsión de cierre. Ante una desviación, identificamos la causa y las decisiones que requieren su intervención.</p><b>En la siguiente sesión revisamos los acuerdos, quién debía ejecutarlos y qué efecto han tenido.</b></details>
+<details><summary>Mejorar las operaciones</summary><p>Seguimos un pedido, una oferta o un cierre mensual de principio a fin. Medimos dónde se pierde tiempo, qué se repite y qué información falta para decidir.</p><b>El equipo prueba el nuevo proceso y contrasta los resultados con el punto de partida.</b></details>
+<details><summary>Adoptar IA en procesos clave</summary><p>Como consultor, ayudo a identificar dónde puede aportar valor la IA, dirigir el piloto e integrar los cambios en el trabajo diario. Definimos qué datos se pueden utilizar, quién revisa las respuestas y cómo formar al equipo.</p><b>Decidimos si ampliar el piloto con datos de calidad, coste, tiempo y uso real.</b><br><a class="under" href="#ia">Ver casos de aplicación</a></details></div></section>
+<section id="metodo">
+<div class="methodHead"><small>Hoshin Kanri</small><h2>Del Consejo <em>a cada persona.</em></h2><p>Elige una prioridad. La matriz X conecta la meta a tres años con el objetivo anual, la iniciativa y el indicador. Sigue el ejemplo para ver cómo vuelve la información al Consejo.</p></div>
+<div class="split journey"><div class="pinned"><div class="tabs" id="goals"><button aria-pressed="true">Margen</button><button>Plazos</button><button>Cobros</button></div>
+<div class="matrix" aria-label="Matriz X de Hoshin Kanri"><div><label>Iniciativa</label><strong></strong></div><div><label>Objetivo anual</label><strong></strong></div><div><label>Indicador</label><strong></strong></div><div><label>Meta a 3 años</label><strong></strong></div></div>
+<div id="owner"></div><div class="caption">Matriz X simplificada · Ejemplo ilustrativo</div></div>
+<div id="story" aria-live="polite"></div></div></section><section id="ia"><div class="split"><div><small>Inteligencia artificial</small><h2>¿Dónde aporta<br><em>valor la IA?</em></h2><p>Entre 2023 y 2025, el porcentaje de empresas de la UE que usan IA ha pasado del 8,1 % al 20 %. Para decidir por dónde empezar, comparo con tu equipo el coste de cada tarea, la frecuencia de los errores y el riesgo de automatizarla.</p></div>
+<div class="chart"><h3>Empresas de la UE que utilizan IA</h3><div>2023<span style="--v:40.5%"></span>8,1 %</div><div>2024<span style="--v:67.5%"></span>13,5 %</div><div>2025<span style="--v:100%"></span>20,0 %</div><a href="https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20251211-2" target="_blank" rel="noopener">Eurostat · Empresas de 10 o más empleados</a></div></div>
+<div class="split demo"><div class="art"><video muted playsinline loop preload="none" poster="public/asesoria/v2.webp" src="public/asesoria/v2.mp4"></video></div><div><small>Ejemplos de aplicación</small><h2>¿Y en tus <em>procesos?</em></h2><div class="tabs" id="cases"><button aria-pressed="true">Compras</button><button>Producción</button><button>Finanzas</button></div><div aria-live="polite" id="example"></div></div></div></section>
+<section id="contacto" class="split"><div><small>Contacto · Sevilla, España</small><h2>Hablemos de<br><em>tu empresa.</em></h2><p>¿Qué decisión tiene pendiente tu Consejo? ¿Qué proceso te gustaría mejorar? Escríbeme para valorar cómo podemos trabajar juntos.</p><a class="under" href="mailto:josemoyacarrasco@gmail.com">josemoyacarrasco@gmail.com</a></div>
+<form><label for="subject">¿En qué puedo ayudarte?</label><select id="subject"><option>Definición del plan estratégico</option><option>Despliegue con Hoshin Kanri</option><option>Seguimiento con el Consejo</option><option>Mejora de operaciones</option><option>Adopción de IA en el negocio</option><option>Otro proyecto</option></select><label for="body">¿Qué te gustaría cambiar?</label><textarea id="body" maxlength="850" required placeholder="Cuéntame brevemente qué ocurre en tu empresa…"></textarea><button class="primary">Preparar correo</button><p id="status">Se abrirá tu aplicación de correo para que revises y envíes el mensaje.</p></form></section></main>
+<footer><a class="brand" href="#inicio"><img src="public/asesoria/mark.svg" alt="">José Moya</a><button id="legal">Privacidad</button><a href="#inicio">Volver arriba</a></footer>
+<dialog><h3>Privacidad</h3><p>El formulario prepara un correo en tu dispositivo. Esta página no guarda su contenido. Si decides enviarlo, José Moya Carrasco utilizará tus datos para atender tu consulta y, si lo solicitas, preparar una propuesta. Puedes solicitar el acceso, rectificación o supresión de tus datos en josemoyacarrasco@gmail.com.</p><form method="dialog"><button class="primary">Cerrar</button></form></dialog></body></html>
